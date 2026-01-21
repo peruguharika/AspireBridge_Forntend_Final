@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Brand Colors -->
+    <color name="colorPrimary">#1565C0</color> <!-- Professional Blue -->
+    <color name="colorPrimaryVariant">#0D47A1</color>
+    <color name="colorSecondary">#42A5F5</color> <!-- Lighter Blue -->
+    <color name="colorAccent">#1565C0</color>
+    <color name="blue_primary">#2563EB</color>
+    
+    <!-- UI Utils -->
+    <color name="background_gray">#F5F5F5</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    
+    <!-- Status Colors -->
+    <color name="green_primary">#00C853</color>
+    <color name="green_light">#E8F5E9</color>
+    <color name="yellow_light">#FFFDE7</color>
+    <color name="orange_primary">#FFAB00</color>
+    <color name="red_primary">#D32F2F</color>
+    <color name="red_600">#D32F2F</color>
+    <color name="gray_200">#EEEEEE</color>
+
+    <!-- Bottom Nav Colors removed to use selectors in res/color/ -->
+    <!-- Note: Selectors use colorPrimary which is now Blue -->
+</resources>

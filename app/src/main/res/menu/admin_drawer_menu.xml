@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_admin_overview"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Overview" />
+        <item
+            android:id="@+id/nav_admin_users"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="User Management" />
+        <item
+            android:id="@+id/nav_admin_approvals"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Pending Approvals" />
+        <item
+            android:id="@+id/nav_admin_bookings"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="All Bookings" />
+        <item
+            android:id="@+id/nav_admin_posts"
+            android:icon="@android:drawable/ic_menu_gallery"
+            android:title="Post Moderation" />
+        <item
+            android:id="@+id/nav_admin_reports"
+            android:icon="@android:drawable/ic_menu_info_details"
+            android:title="System Reports" />
+        <item
+            android:id="@+id/nav_admin_wallet"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Wallet &amp; Withdrawals" />
+        <item
+            android:id="@+id/nav_admin_pricing"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Pricing Settings" />
+        <item
+            android:id="@+id/nav_admin_mailer"
+            android:icon="@android:drawable/ic_menu_send"
+            android:title="Mail System" />
+    </group>
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>

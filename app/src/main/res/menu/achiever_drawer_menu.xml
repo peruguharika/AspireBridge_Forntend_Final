@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_overview"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Overview" />
+        <item
+            android:id="@+id/nav_bookings"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Booking Requests" />
+        <item
+            android:id="@+id/nav_sessions"
+            android:icon="@android:drawable/ic_menu_camera"
+            android:title="Sessions" />
+        <item
+            android:id="@+id/nav_wallet"
+            android:icon="@android:drawable/ic_menu_rotate"
+            android:title="Wallet &amp; Earnings" />
+        <item
+            android:id="@+id/nav_availability"
+            android:icon="@android:drawable/ic_menu_recent_history"
+            android:title="Availability" />
+        <item
+            android:id="@+id/nav_posts"
+            android:icon="@android:drawable/ic_menu_edit"
+            android:title="Success Stories" />
+        <item
+            android:id="@+id/nav_connections"
+            android:icon="@android:drawable/ic_menu_share"
+            android:title="Connections" />
+        <item
+            android:id="@+id/nav_resources"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Resources" />
+        <item
+            android:id="@+id/nav_masterclass"
+            android:icon="@android:drawable/ic_menu_compass"
+            android:title="Master Classes" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Profile" />
+        <item
+            android:id="@+id/nav_help"
+            android:icon="@android:drawable/ic_menu_help"
+            android:title="Help &amp; Support" />
+    </group>
+    <item android:title="Account">
+        <menu>
+            <item
+                android:id="@+id/nav_logout"
+                android:icon="@android:drawable/ic_lock_power_off"
+                android:title="Logout" />
+        </menu>
+    </item>
+</menu>

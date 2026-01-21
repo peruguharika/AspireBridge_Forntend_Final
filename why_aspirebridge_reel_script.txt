@@ -1,0 +1,210 @@
+WHY ASPIREBRIDGE - INSTAGRAM REEL STYLE SCRIPT (1:15)
+======================================================
+Duration: 1 minute 15 seconds (75 sec) | Format: Vertical (9:16)
+Style: App Demo with Text Overlays
+
+VISUAL GUIDE: Show app screen recordings throughout
+TEXT STYLE: Black box background, YELLOW highlights for keywords
+
+---
+
+[0:00 - 0:05]
+VISUAL: AspireBridge logo animation with tagline
+TEXT: "Hello everyone, welcome to AspireBridge"
+
+[0:05 - 0:10]
+VISUAL: Show students struggling with books/exams
+TEXT: "Dreaming of CRACKING competitive exams?"
+HIGHLIGHT: "CRACKING" in yellow
+
+[0:10 - 0:15]
+VISUAL: Show university campus/study abroad imagery
+TEXT: "Want to STUDY ABROAD at top universities?"
+HIGHLIGHT: "STUDY ABROAD" in yellow
+
+[0:15 - 0:20]
+VISUAL: Show confused student with question marks
+TEXT: "But struggling WITHOUT proper guidance?"
+HIGHLIGHT: "WITHOUT" in yellow
+
+[0:20 - 0:25]
+VISUAL: AspireBridge app opens, show landing screen
+TEXT: "AspireBridge is built for AMBITIOUS students"
+HIGHLIGHT: "AMBITIOUS" in yellow
+
+[0:25 - 0:30]
+VISUAL: Show achiever profiles scrolling
+TEXT: "Connect with VERIFIED achievers who succeeded"
+HIGHLIGHT: "VERIFIED" in yellow
+
+[0:30 - 0:35]
+VISUAL: Show admin dashboard reviewing profiles
+TEXT: "Here's what makes us DIFFERENT"
+HIGHLIGHT: "DIFFERENT" in yellow
+
+[0:35 - 0:40]
+VISUAL: Admin reviewing scorecard and credentials
+TEXT: "Every achiever is ADMIN VERIFIED"
+HIGHLIGHT: "ADMIN VERIFIED" in yellow
+
+[0:40 - 0:45]
+VISUAL: Close-up of verification badge and documents
+TEXT: "We review CREDENTIALS, SCORECARDS, success stories"
+HIGHLIGHT: "CREDENTIALS" and "SCORECARDS" in yellow
+
+[0:45 - 0:50]
+VISUAL: Show achiever profile with verified badge
+TEXT: "Only GENUINE EXPERTS can mentor you"
+HIGHLIGHT: "GENUINE EXPERTS" in yellow
+
+[0:50 - 0:55]
+VISUAL: Aspirant browsing achiever profiles
+TEXT: "Browse profiles, read REAL success stories"
+HIGHLIGHT: "REAL" in yellow
+
+[0:55 - 1:00]
+VISUAL: Booking slot selection screen
+TEXT: "Book ONE-ON-ONE video sessions anytime"
+HIGHLIGHT: "ONE-ON-ONE" in yellow
+
+[1:00 - 1:05]
+VISUAL: Payment screen with wallet integration
+TEXT: "SECURE payments through integrated wallet"
+HIGHLIGHT: "SECURE" in yellow
+
+[1:05 - 1:10]
+VISUAL: Video call session showing mentor and student
+TEXT: "Get PERSONALIZED guidance from achievers"
+HIGHLIGHT: "PERSONALIZED" in yellow
+
+[1:10 - 1:15]
+VISUAL: Dashboard showing completed sessions and progress
+TEXT: "Track EVERY SESSION, every step to SUCCESS"
+HIGHLIGHT: "EVERY SESSION" and "SUCCESS" in yellow
+
+[1:15 - 1:20]
+VISUAL: Success montage - happy students
+TEXT: "Join THOUSANDS transforming dreams to reality"
+HIGHLIGHT: "THOUSANDS" in yellow
+
+[1:20 - 1:25]
+VISUAL: AspireBridge logo with download button
+TEXT: "Download NOW and start your journey"
+HIGHLIGHT: "NOW" in yellow
+
+[1:25 - 1:30]
+VISUAL: Tagline animation
+TEXT: "AspireBridge - Where ASPIRATIONS meet ACHIEVEMENT"
+HIGHLIGHT: "ASPIRATIONS" and "ACHIEVEMENT" in yellow
+
+======================================================
+
+CAPCUT PRODUCTION GUIDE:
+------------------------
+
+1. TEXT OVERLAY SETTINGS:
+   - Font: Bold Sans-Serif (Montserrat/Poppins/Inter)
+   - Font Size: Large (readable on mobile)
+   - Background: Black rounded rectangle with 70% opacity
+   - Position: Bottom-center (leave space for Instagram UI)
+   - Duration: 5 seconds per text
+   - Animation: Fade in (0.3s) / Fade out (0.3s)
+
+2. KEYWORD HIGHLIGHTING (Make these YELLOW #FFD700):
+   - CRACKING
+   - STUDY ABROAD
+   - WITHOUT
+   - AMBITIOUS
+   - VERIFIED
+   - DIFFERENT
+   - ADMIN VERIFIED
+   - CREDENTIALS
+   - SCORECARDS
+   - GENUINE EXPERTS
+   - REAL
+   - ONE-ON-ONE
+   - SECURE
+   - PERSONALIZED
+   - EVERY SESSION
+   - SUCCESS
+   - THOUSANDS
+   - NOW
+   - ASPIRATIONS
+   - ACHIEVEMENT
+
+3. VISUALS TO RECORD:
+   - App logo animation
+   - Student struggle B-roll (optional stock footage)
+   - AspireBridge landing screen
+   - Achiever profile browsing
+   - Admin dashboard (blur sensitive info)
+   - Scorecard review screen
+   - Verification badge close-up
+   - Success stories section
+   - Slot booking interface
+   - Payment/wallet screen
+   - Live video call session (demo)
+   - Dashboard with booking history
+   - Success montage
+   - Download CTA screen
+
+4. TRANSITIONS:
+   - Use quick cuts (0.2s crossfade)
+   - Sync transitions with text changes
+   - Keep it fast-paced and energetic
+   - Match cuts to music beats
+
+5. AUDIO:
+   - Background Music: Upbeat motivational track
+   - Music Volume: 30-40% (if using voiceover)
+   - Optional: Professional voiceover reading text
+   - Add subtle "whoosh" sounds on transitions
+
+6. PACING:
+   - Each section: 5 seconds
+   - Total sections: 15
+   - Keep viewer engaged with quick changes
+   - Build momentum toward the CTA
+
+======================================================
+
+FILMING TIPS:
+-------------
+
+1. Screen Recording:
+   - Use Android screen recorder at 1080p
+   - Record in portrait mode (9:16)
+   - Show real interactions (taps, scrolls)
+   - Keep UI clean and professional
+
+2. Text Timing:
+   - Text should appear BEFORE the action
+   - Hold for 3-4 seconds
+   - Fade out as next section begins
+
+3. Visual Hierarchy:
+   - Most important: App UI
+   - Second: Text overlays
+   - Third: Background music
+
+4. Instagram Optimization:
+   - Export at 1080x1920 (9:16)
+   - 30fps minimum
+   - Add captions for sound-off viewing
+   - First 3 seconds are CRUCIAL (hook viewers)
+
+======================================================
+
+ALTERNATIVE STRUCTURE (If you want more admin focus):
+-----------------------------------------------------
+
+You can extend the admin verification section (0:30-0:50)
+to 25-30 seconds by adding:
+- "Admin reviews EVERY application"
+- "Checks EDUCATIONAL background"
+- "Verifies ACHIEVEMENT proof"
+- "Ensures QUALITY mentorship"
+
+This emphasizes your unique selling point even more!
+
+======================================================

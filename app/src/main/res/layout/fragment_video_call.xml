@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#111827">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Video Call Interface"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:layout_gravity="center"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/tvRoomId"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Room ID: ..."
+        android:textColor="#9CA3AF"
+        android:layout_gravity="center"
+        android:layout_marginTop="32dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:padding="32dp"
+        android:gravity="center">
+
+        <View
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/circle_bg"
+            android:backgroundTint="#374151"/>
+            
+        <Space android:layout_width="24dp" android:layout_height="wrap_content"/>
+
+        <Button
+            android:id="@+id/btnEndCall"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:background="@drawable/circle_bg"
+            android:backgroundTint="#EF4444" 
+            android:text="End"
+            android:textColor="@color/white"
+            android:textStyle="bold"/>
+            
+        <Space android:layout_width="24dp" android:layout_height="wrap_content"/>
+        
+        <View
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:background="@drawable/circle_bg"
+            android:backgroundTint="#374151"/>
+
+    </LinearLayout>
+
+</FrameLayout>

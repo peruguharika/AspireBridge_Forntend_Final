@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:padding="24dp">
+
+    <!-- Central visual -->
+    <LinearLayout
+        android:id="@+id/centerContent"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toTopOf="@id/bottomControls"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.4">
+
+        <FrameLayout
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:layout_marginBottom="40dp">
+             <!-- Circle Background -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_circle"
+                android:backgroundTint="#F8FAFC" /> <!-- Light Gray background for icon -->
+            
+             <!-- Icon -->
+             <ImageView
+                 android:layout_width="64dp"
+                 android:layout_height="64dp"
+                 android:layout_gravity="center"
+                 android:src="@drawable/logo_blue_theme" />
+        </FrameLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Learn from Achievers"
+            android:textColor="#1E293B"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connect with verified government exam achievers who have cracked SSC, Banking, PSC, Railways &amp; UPSC exams"
+            android:textColor="#64748B"
+            android:textSize="16sp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:paddingHorizontal="16dp"/>
+
+    </LinearLayout>
+
+    <!-- Powered by SIMATS -->
+    <TextView
+        android:id="@+id/tvPoweredBy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Powered by SIMATS"
+        android:textColor="#94A3B8"
+        android:textSize="12sp"
+        android:textStyle="italic"
+        android:layout_marginBottom="12dp"
+        app:layout_constraintBottom_toTopOf="@id/bottomControls"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/bottomControls"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_marginBottom="24dp">
+        
+        <TextView
+             android:id="@+id/tvSkip"
+             android:layout_width="wrap_content"
+             android:layout_height="wrap_content"
+             android:text="Skip"
+             android:textColor="#64748B"
+             android:textSize="16sp"
+             android:padding="16dp"
+             android:layout_weight="0"/>
+
+         <View
+             android:layout_width="0dp"
+             android:layout_height="0dp"
+             android:layout_weight="1"/>
+        
+        <!-- Next Button -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnNext"
+            android:layout_width="120dp"
+            android:layout_height="56dp"
+            android:text="Next"
+            app:icon="@android:drawable/ic_media_play"
+            app:iconGravity="textEnd"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            app:cornerRadius="12dp"
+            android:backgroundTint="@color/colorPrimary" />
+
+    </LinearLayout>
+
+    <!-- Page Indicator Dots (Static visual for now as we have single screen) -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toTopOf="@id/bottomControls"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="40dp">
+
+        <View
+            android:layout_width="24dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:background="@drawable/bg_rounded_card"
+            android:backgroundTint="@color/colorPrimary" />
+             <View
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:background="@drawable/bg_circle"
+            android:backgroundTint="#E2E8F0"
+            android:layout_marginEnd="4dp"/>
+             <View
+            android:layout_width="6dp"
+            android:layout_height="6dp"
+            android:background="@drawable/bg_circle"
+            android:backgroundTint="#E2E8F0"/>
+            
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
